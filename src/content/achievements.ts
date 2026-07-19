@@ -4,5 +4,6 @@ export const achievements = [
   "Solved 250+ DSA problems",
   "Solved 17+ advanced graph algorithms",
   "Perfect 10.0 SGPA in the fifth semester",
+  "9.13/10 CGPA",
   "Department Rank 7"
 ];

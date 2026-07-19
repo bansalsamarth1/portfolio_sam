@@ -2,6 +2,7 @@ export const experience = [
   {
     company: "Dev Consultancy",
     role: "Software Engineer",
+    dates: "May 2026 – Jul 2026",
     themes: [
       "Forward-deployed engineering",
       "Direct founder and client collaboration",
